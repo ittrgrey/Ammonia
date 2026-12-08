@@ -1,4 +1,4 @@
-Ammonia is a modern macOS extension/tweak loader, enabling modifications on Mac systems. SIP must be disabled. 
+Ammonia (rebase) is a modern macOS extension/tweak loader, enabling modifications on Mac systems. SIP must be disabled. 
 
 # Quick Install
 - Turn off SIP
@@ -67,5 +67,14 @@ Global allowlists should be placed in the core folder and be named 'ammonia_glob
 
 Global blacklists function much like local per-tweak blacklists, and are named 'ammonia_global.blacklist'. The entries in this file (as well as the allowlist) are inherited by the per-tweak lists automatically by the injection system. You may also use a single '*' character in any global or local blacklist to blacklist all applications by default, in which case only those in the global or tweak allowlist will be injected with tweak libraries.
 
-## Support Ammonia
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/corebedtime)
+## Rebase Explanation
+Concerns have been raised recently regarding the direction of the upstream repository merging AI-generated code. This fork has been branched off from the last-known clean commit of the project. 
+
+The rebase is not intended to be a personal attack on anyone, nor detract from Ammonia. Rather, it exists to make Ammonia better, and give users a clear choice.
+
+Upstream changes will be reviewed on a case-by-case basis to determine whether they meet this repository's quality standards. 
+
+Any changes must reasonably improve the tweak system's reliability, performance, or user experience.
+
+AI-generated code, commits, and PRs will not be merged back into this fork.
+Similarly, any AI-generated issues will be closed without review.
